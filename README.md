@@ -4,11 +4,11 @@
  <p align="center">Principle of WinRAR key generation</p>
 </p>
 <p align="center">
-  <a href="https://github.com/bitcookies/winrar-keygen/releases"><img src="https://img.shields.io/github/v/release/bitcookies/winrar-keygen?label=version" /></a>
-  <a href="https://github.com/bitcookies/winrar-keygen/issues"><img alt="Issues" src="https://img.shields.io/github/issues/bitcookies/winrar-keygen?color=F48D73" /></a>
+  <a href="https://github.com/arefinx/winrar-keygen/releases"><img src="https://img.shields.io/github/v/release/arefinx/winrar-keygen?label=version" /></a>
+  <a href="https://github.com/arefinx/winrar-keygen/issues"><img alt="Issues" src="https://img.shields.io/github/issues/arefinx/winrar-keygen?color=F48D73" /></a>
   <img src="https://img.shields.io/badge/Visual%20Studio-2022-5D4298?logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBzdGFuZGFsb25lPSJubyI/PjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+PHN2ZyB0PSIxNzI4MTA5NjA3MzUyIiBjbGFzcz0iaWNvbiIgdmlld0JveD0iMCAwIDEwMjQgMTAyNCIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHAtaWQ9IjYxMjAiIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiPjxwYXRoIGQ9Ik03MTguOTMzMzMzIDg1LjMzMzMzM0wzODcuODQgNDE2Ljg1MzMzM2wtMjA5LjA2NjY2Ny0xNjQuNjkzMzMzTDg3LjQ2NjY2NyAyOTguNjY2NjY3djQyNi42NjY2NjZsOTEuNzMzMzMzIDQ2LjUwNjY2NyAyMTAuMzQ2NjY3LTE2NC4yNjY2NjdMNzE5Ljc4NjY2NyA5MzguNjY2NjY3IDkzOC42NjY2NjcgODUwLjM0NjY2N1YxNzAuNjY2NjY3ek0xODYuNDUzMzMzIDYxMC4xMzMzMzNWNDExLjczMzMzM2wxMDQuMTA2NjY3IDEwMy42OHogbTUyNi4wOCA1NS4wNEw1MTQuMTMzMzMzIDUxMmwxOTguNC0xNTMuMTczMzMzeiIgcC1pZD0iNjEyMSIgZmlsbD0iIzk1OWRhNSI+PC9wYXRoPjwvc3ZnPg==" />
-  <a href="https://github.com/bitcookies/winrar-keygen/actions"><img src="https://github.com/bitcookies/winrar-keygen/actions/workflows/keygen.yml/badge.svg" /></a>
-  <a href="https://github.com/bitcookies/winrar-keygen/blob/master/LICENSE"><img alt="License" src="https://img.shields.io/github/license/bitcookies/winrar-keygen.svg" /></a>
+  <a href="https://github.com/arefinx/winrar-keygen/actions"><img src="https://github.com/arefinx/winrar-keygen/actions/workflows/keygen.yml/badge.svg" /></a>
+  <a href="https://github.com/arefinx/winrar-keygen/blob/master/LICENSE"><img alt="License" src="https://img.shields.io/github/license/arefinx/winrar-keygen.svg" /></a>
 </p>
 <p align="center">
   <a href="README.zh-CN.md">简体中文</a> | <a href="README.md">English</a>
@@ -198,11 +198,11 @@ If you get an invalid key, please check [the specific solution](#7-invalid-key).
 
 I recommend using the Github Actions, but you can still do your own compilation.
 
-If you don't want to compile it yourself, you can also go to the [release](https://github.com/bitcookies/winrar-keygen/releases/) page to get `winrar-keygen.exe`.
+If you don't want to compile it yourself, you can also go to the [release](https://github.com/arefinx/winrar-keygen/releases/) page to get `winrar-keygen.exe`.
 
 ### 6.1 Prerequisites
 
-1. Please make sure that you have **Visual Studio 2022**. Because this is a VS2022 project. If you are still using Visual Studio 2019, you can find projects for VS2019 in the [vs2019](https://github.com/bitcookies/winrar-keygen/tree/vs2019) branch, but this branch will no longer be maintained.
+1. Please make sure that you have **Visual Studio 2022**. Because this is a VS2022 project. If you are still using Visual Studio 2019, you can find projects for VS2019 in the [vs2019](https://github.com/arefinx/winrar-keygen/tree/vs2019) branch, but this branch will no longer be maintained.
 
 2. Please make sure you have installed `vcpkg` and the following libraries:
 
@@ -329,7 +329,7 @@ Why is my `rarreg.key` invalid?
 winrar-keygen.exe <TEXT1> <TEXT2>
 ```
 
-You can refer to: [Generation of "rarreg.key"](https://github.com/bitcookies/winrar-keygen/blob/master/README.HOW_DOES_IT_WORK.md#7-generation-of-rarregkey)
+You can refer to: [Generation of "rarreg.key"](https://github.com/arefinx/winrar-keygen/blob/master/README.HOW_DOES_IT_WORK.md#7-generation-of-rarregkey)
 
 ### 7.2 Text encoding
 
@@ -355,16 +355,16 @@ winrar-keygen.exe "utf8:Github" "Github.com" | Out-File -Encoding utf8 rarreg.ke
 
 ### 8.1 Suggestion
 
-If you encounter some problems, you can report on the [Issues](https://github.com/bitcookies/winrar-keygen/issues) page. There will be many enthusiastic developers or Github users to help you.
+If you encounter some problems, you can report on the [Issues](https://github.com/arefinx/winrar-keygen/issues) page. There will be many enthusiastic developers or Github users to help you.
 
-This project welcomes contributions and suggestions. You can make suggestions in [Issues](https://github.com/bitcookies/winrar-keygen/issues), or submit a pull request 😄
+This project welcomes contributions and suggestions. You can make suggestions in [Issues](https://github.com/arefinx/winrar-keygen/issues), or submit a pull request 😄
 
 ### 8.2 Thanks
 
-Thank you very much to some enthusiastic developers for helping answer some questions in [Issues](https://github.com/bitcookies/winrar-keygen/issues).
+Thanks to [@Bitcookies](https://github.com/bitcookies)
 
-🏆 Special Thanks [@Sonic-The-Hedgehog-LNK1123](https://github.com/Sonic-The-Hedgehog-LNK1123)
+Special Thanks [@Sonic-The-Hedgehog-LNK1123](https://github.com/Sonic-The-Hedgehog-LNK1123)
 
 ## 9. License
 
-The code is available under the [MIT license](https://github.com/bitcookies/winrar-keygen/blob/master/LICENSE)
+The code is available under the [MIT license](https://github.com/arefinx/winrar-keygen/blob/master/LICENSE)
